@@ -368,9 +368,12 @@
       }
     },
     "blender-mcp": {
-      "command": "uvx",
+      "command": "python3",
       "args": [
-        "blender-mcp"
+        "-I",
+        "-S",
+        "-u",
+        "scripts/blender-mcp.py"
       ]
     },
     "aruba-cx-mcp": {
