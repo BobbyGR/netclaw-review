@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sourceSha256": "e59b9c151fb18864cbdeb7650e9cf0925d13f918060473d5694b20a07ff74353",
+  "sourceSha256": "5344be234503c32b46c39cbf64b94f98b1e93a6122edf9f6f7dc6ad184480ffa",
   "components": [
     {
       "id": "hermes-hud",
@@ -833,7 +833,7 @@
     {
       "id": "blender",
       "function": "component_install_blender",
-      "sha256": "7699106df1f2d870d7701c88e486d0e79bbc348c88bfbe75454348b70cb87222",
+      "sha256": "1484a568454baf795b747b5c7f3ec522e0fdafe6f5d9fd2bfa1f9d7f2a9df871",
       "adapter": "isolated-shell",
       "reason": "Owned source copy, isolated OS home, prefix/cache and component Python; no credentials during dependency installation.",
       "postcondition": "selected-registration-artifacts-and-discovery",
