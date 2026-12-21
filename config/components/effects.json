@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sourceSha256": "6db93bce3fdec81a747102f0e0549dd64c17ddcedc4d09bc51eca3d6c55d1ea3",
+  "sourceSha256": "b946951ba7c949049ebe336759441eeb98da56ad7a7492e93fe5b0b6ab8ddda9",
   "components": [
     {
       "id": "hermes-hud",
@@ -724,7 +724,7 @@
     {
       "id": "gitlab",
       "function": "component_install_gitlab",
-      "sha256": "213b5255bb9f80f58bf92a9844d4c59d8d284eb59a43cbaf45d676940cc5638d",
+      "sha256": "f32439f3413e84d88e6835ad70a3007c840fd07489b7a3ad27c9311bf1a54b62",
       "adapter": "isolated-shell",
       "reason": "Owned source copy, isolated OS home, prefix/cache and component Python; no credentials during dependency installation.",
       "postcondition": "selected-registration-artifacts-and-discovery",
