@@ -819,7 +819,7 @@ export const ENV_MAP = {
       "SPLUNK_VERIFY_SSL"
     ],
     "files": [],
-    "notes": "Splunk MCP Server via uvx. Host is the Splunk management port URL (e.g., https://splunk:8089). Token is a Splunk auth token."
+    "notes": "Operator-provisioned splunk-mcp on the runtime PATH. Host is the Splunk management port URL (e.g., https://splunk:8089). Token is a Splunk auth token."
   },
   "terraform": {
     "env": [
@@ -8957,7 +8957,7 @@ export const COMPONENT_SETTINGS = {
     {
       "key": "SPLUNK_TOKEN",
       "label": "Splunk Token",
-      "help": "Splunk MCP Server via uvx. Host is the Splunk management port URL (e.g., https://splunk:8089). Token is a Splunk auth token.",
+      "help": "Operator-provisioned splunk-mcp on the runtime PATH. Host is the Splunk management port URL (e.g., https://splunk:8089). Token is a Splunk auth token.",
       "classification": "secret",
       "valueType": "string",
       "required": "always",
@@ -8981,7 +8981,7 @@ export const COMPONENT_SETTINGS = {
     {
       "key": "SPLUNK_VERIFY_SSL",
       "label": "Splunk Verify Ssl",
-      "help": "Splunk MCP Server via uvx. Host is the Splunk management port URL (e.g., https://splunk:8089). Token is a Splunk auth token.",
+      "help": "Operator-provisioned splunk-mcp on the runtime PATH. Host is the Splunk management port URL (e.g., https://splunk:8089). Token is a Splunk auth token.",
       "classification": "public",
       "valueType": "boolean",
       "required": "optional",
